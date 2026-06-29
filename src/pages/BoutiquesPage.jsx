@@ -6,8 +6,7 @@ const boutiques = [
     location: 'The Dubai Mall, Fashion Avenue',
     hours: 'Daily 10:00 AM – 10:00 PM',
     phone: '+971 4 123 4567',
-    image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCw4lLKFJQK1pGgsTUbszmCbIdaznIE4lfjBRmLxZWLt-4GOCWcw1mVYgBb2FAO-42mfHx4HWJH3PqF52PeRoGvh_QJ3D8KsEM5JUeChsGs7hdFAHwDwDWlZZIRIzqpQN20huG6iS2yQb7PlQnuiv1r3_oiDCQWRv41mnPABCOltTm0FnWRY4cN6aXGkovf4o9emMhhY4x4j7SyYNL7zzL2F3-JhsKVLbMhdYuuD2p9uFI0UyKAlbcFocs9ed4n6jb-vBdvAdSAJ2hI',
+    image: '/crystal-flacons.png',
     flagship: true,
   },
   {
@@ -15,8 +14,7 @@ const boutiques = [
     location: 'Mayfair, Bond Street',
     hours: 'Mon–Sat 10:00 AM – 8:00 PM',
     phone: '+44 20 7123 4567',
-    image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCVMXoLxhHOz0zO1a_fwcFG5BamEcbs_UAf5g8LQIdehnbpKmvwLVd3rKBBkwviZdpeYRAZwY4rpEI3yysPhnnkW0uBPn3vnWUaSN5hhHGjQUjFNITwBRJuQkFNrJc1eQvcYviEepRZxIBhAQwo94z0JemaNhR7Wt5_6QL5Pl_2_Ynr-LqW7LIqEKYUPhwe7MS1qh43ZmZ9Oc0ASueWM3xxXKbylHyrCVTozmsG4oV0XX8aIiRGWMX_PirZBYkuV0gKmML7PyRIg8f1',
+    image: '/promise-bottle.png',
     flagship: false,
   },
   {
@@ -24,8 +22,7 @@ const boutiques = [
     location: 'Avenue Montaigne',
     hours: 'Mon–Sat 10:00 AM – 7:00 PM',
     phone: '+33 1 23 45 67 89',
-    image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuAc9bLH4Z2yyf0Qk3Al1Rg9kgBolROGRLsqr_7Am8wngKaluEe_f5VAy9zoq-Dn71ANatDrVZX5gNO-czgd-Sc17R3XLjByAZjhcc2ysJKTrz3f3wrzsxEtsldGyEK8lgEO_np78oqnfF0qN1YU3duHERyQy4uCi3fxhrl3ECY4O3UX4cCUXYgUYyymMJWeWc1dEGQnqpvJa-cqRiczQW5zr09K7ttgpEbUYoHLL1bYxrJvKSZ0lksd3Ijhad9oaU3BDmwc4t3HoPTj',
+    image: '/blossom-oud.png',
     flagship: false,
   },
 ];
@@ -35,16 +32,13 @@ export default function BoutiquesPage() {
 
   // Custom cursor
   useEffect(() => {
-    const cursor = cursorRef.current;
-    if (!cursor) return;
-
     const handleMouseMove = (e) => {
-      cursor.style.left = e.clientX + 'px';
-      cursor.style.top = e.clientY + 'px';
+      if (cursorRef.current) {
+        cursorRef.current.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+      }
     };
-
-    document.addEventListener('mousemove', handleMouseMove);
-    return () => document.removeEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
   // Stagger reveal on scroll
@@ -75,30 +69,34 @@ export default function BoutiquesPage() {
       <div className="pt-32">
         {/* Hero Section */}
         <section className="px-margin-mobile md:px-margin-desktop mb-section-gap">
-          <div className="asymmetric-grid gap-gutter">
-            <div className="col-span-12 lg:col-span-5 flex flex-col justify-center stagger-item">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-7 flex flex-col justify-center stagger-item pr-0 lg:pr-8">
               <span className="text-primary font-label text-label-sm tracking-[0.2em] uppercase mb-4">
                 Our Presence
               </span>
               <h1 className="font-display text-display-lg mb-8 text-on-surface leading-[1.1]">
                 Sanctuaries of Fragrance
               </h1>
-              <p className="font-body text-body-lg text-on-surface-variant max-w-md mb-10">
+              <p className="font-body text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
                 Step into our world of liquid gold. Each boutique is designed as a sensory vault,
                 preserving the ancient traditions of oud in a contemporary architectural frame.
               </p>
             </div>
-            <div className="col-span-12 lg:col-span-7 h-[70vh] relative stagger-item" style={{ transitionDelay: '0.2s' }}>
+            <div className="lg:col-span-5 aspect-[3/4] max-h-[750px] w-full relative stagger-item group overflow-hidden rounded-lg bento-item shadow-2xl border border-primary/20" style={{ transitionDelay: '0.2s' }}>
               <img
                 alt="Luxurious boutique interior"
-                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 ease-in-out"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwzujqCmfVPEsoyG_aQrGV7Av65BD-WZtn8qG7Zo0evnNi2vrk8rWcgP7rpXA08EyPOxw0CzOcmLDapGcKfU2TKFl58_H3s7YszBnyRwHwK5j_buWNhhsrkWP2XyrTGc6bl6BWcJQUjhQtK9QS-rXsoBeUA6v9fiy0oryTWdGCzhTDqOLx4ixZvvBOiSZ7NjLTHO4sCAIigB_4fteFSHD9mcMEhcxT6WAk8pQeGbyO4W90a114A0a6udp8Xb1tpC5ff28EyCzP2I2n"
+                className="w-full h-full object-cover object-center group-hover:scale-105 transition-all duration-1000 ease-in-out"
+                src="/attar-discovery-set.png"
               />
-              <div className="absolute bottom-10 left-10 p-6 luxury-glass border border-primary/20 max-w-xs">
-                <p className="text-primary font-label text-label-sm uppercase tracking-widest mb-2">
+              <div className="absolute inset-0 bg-gradient-to-t from-surface/90 via-transparent to-transparent opacity-80" />
+              <div className="absolute bottom-10 left-10 right-10">
+                <span className="font-label text-label-sm uppercase text-primary mb-2 block tracking-widest">
                   Flagship Experience
-                </p>
-                <p className="text-on-surface text-body-md">
+                </span>
+                <h3 className="font-headline text-headline-md text-on-surface mb-2">
+                  Sharjah &amp; Dubai Ateliers
+                </h3>
+                <p className="text-on-surface-variant text-body-md leading-relaxed">
                   Immerse yourself in the scent of heritage within our meticulously curated spaces.
                 </p>
               </div>

@@ -115,7 +115,7 @@ export default function CollectionsPage() {
                 className="absolute inset-0 bg-cover bg-center product-card-hover"
                 style={{
                   backgroundImage:
-                    "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYXWSZZSk_bOjffgvX_n-yVzYIzbTrTyRHvB5RHvAfbHhDTxrV6YBZT00r0lxpuPPNWWIRK9lJ8BjEQ4FCDpjwd5FPil2rhViFLrEbGqTnzkEmOsl2DGZ9hZxN_r-XYDHBeOuvwHylnePqVBTwSkX_rW3plz3Rf5x2J7CHlfiiMYwBqUUY8dZmu38E9pQapYFwPi8ydGdVrMI0jLpqMt4bVG_LlniRcYam0UItH6KqpTasKTFlINZY7SSHAXPpD_Zq9bHAnLQFKJ9R')",
+                    "url('/blossom-oud.png')",
                 }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-surface/90 via-transparent to-transparent opacity-60" />
@@ -146,7 +146,7 @@ export default function CollectionsPage() {
                 className="absolute inset-0 bg-cover bg-center product-card-hover"
                 style={{
                   backgroundImage:
-                    "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwzujqCmfVPEsoyG_aQrGV7Av65BD-WZtn8qG7Zo0evnNi2vrk8rWcgP7rpXA08EyPOxw0CzOcmLDapGcKfU2TKFl58_H3s7YszBnyRwHwK5j_buWNhhsrkWP2XyrTGc6bl6BWcJQUjhQtK9QS-rXsoBeUA6v9fiy0oryTWdGCzhTDqOLx4ixZvvBOiSZ7NjLTHO4sCAIigB_4fteFSHD9mcMEhcxT6WAk8pQeGbyO4W90a114A0a6udp8Xb1tpC5ff28EyCzP2I2n')",
+                    "url('/attar-discovery-set.png')",
                 }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-surface/90 via-transparent to-transparent" />
@@ -174,20 +174,17 @@ export default function CollectionsPage() {
               {
                 name: 'Emerald Sands',
                 price: '$285',
-                image:
-                  'https://lh3.googleusercontent.com/aida-public/AB6AXuBy0q9c6rt153vdCx_NPhzKBHjT_PfG5MRsqsH0v8_dfO20fJJTDRmFzVn0OTTToHON6IGPb3wqx_WgvnIFH473l8zbXMO1c4zUH_0I02aOBKijvTBNkwhCaPELyapB2HXeFBbRACZy8Pr9AlS-oxa3Or4eGQz9QyqxhKYGHMXAPqBV7aGUTiVqMKe9miz5dxpNbdGlO-TNw-MGAzTItmn28gPysg_snBEdA1gx_cxdeOxjAmGjofDznFQNsUOlvPJUGVAEz2PUkTXu',
+                image: '/arabian-green-perfume.png',
               },
               {
                 name: 'Amber Heritage',
                 price: '$310',
-                image:
-                  'https://lh3.googleusercontent.com/aida-public/AB6AXuC76BSwX8vCM9xmBwLbhEvf4ylclApKKwdAxNOnMK6IRP_FmFW2OYla1YY_HHf4b5BUd8tJDigtfoqCeHfMAKelFFVFT2ViG8riA_Ko_Itz6WDKX-cz5ciugbisaR4eHu5m1cPa_ohOwLeIYzN77v9H5s2hfIEjOivysSnlbmDdOKUw1sPm_c_g5AhzB3BdZgsF0b_Vz7VyI90P_DstUvzx1OX0sFfjsxPmyT0T1dLUWsfbVx9iNNHrGPUo8OgrjFnsur2zXSdu9EuF',
+                image: '/promise-bottle.png',
               },
               {
                 name: 'Ivory Whisper',
                 price: '$245',
-                image:
-                  'https://lh3.googleusercontent.com/aida-public/AB6AXuDLm73SGHlEUoNW0BY231Gys9dkgcM3eQ2GG1FPoPySzSEpnPJWdWpyJ7tSTlx0Q_3mAUhTmuUic10kVt5Ef148Lp4Shu6q70oMeSyzqpdV-kr6SBlUg9ywkK-NeVS9biWh2col4yyQMyrAT8DxQYra_KLe8UfxutQIkN7q-TIcsF1ckhse_ISgH_3Ll1iZ9Pane6CgT2z7qL2gXExs7PMVMYaSUlN9EPK1jpETdb2rpIkWHElU5fHNshKkuQJDC1ripVHn7WYP6YVV',
+                image: '/crystal-flacons.png',
               },
             ].map((product) => (
               <div

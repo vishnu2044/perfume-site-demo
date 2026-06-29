@@ -9,10 +9,9 @@ export default function HomePage() {
           <div
             className="w-full h-full"
             style={{
-              backgroundImage:
-                "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeZSgWfLjsE3hAhniRhwZIfsxHQ5X_gKTkyvyieXDe-C9v5hvIfUl1id-RoySVUsYqEedf0Ns3ylw0bhD7i2ASNqfD24gmA_5EFr7pPudsjTcXxnyBqKoNuqQN6TfKsKDi9YWXodTwc03z1fwu0p5bygOkc9PsP2NqfrYhqJRtUUBP1xhD6c7Y_jIBnl6khGI6G26L8GHmBtE-3oErYPTUzoOaWn118gPgpeDsOoGjdC9cpgy_MA0JNglW6OXGZGrFr-TzDOtKVGn4')",
+              backgroundImage: "url('/arabian-green-perfume.png')",
               backgroundSize: 'cover',
-              backgroundPosition: 'center 15%',
+              backgroundPosition: 'center',
               backgroundRepeat: 'no-repeat',
               backgroundAttachment: 'fixed',
             }}
@@ -62,7 +61,7 @@ export default function HomePage() {
             <img
               className="w-full aspect-[4/5] object-cover relative z-10 shadow-2xl"
               alt="Raw agarwood chips with aromatic smoke, reflecting the heritage of Arabic perfumery"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc9bLH4Z2yyf0Qk3Al1Rg9kgBolROGRLsqr_7Am8wngKaluEe_f5VAy9zoq-Dn71ANatDrVZX5gNO-czgd-Sc17R3XLjByAZjhcc2ysJKTrz3f3wrzsxEtsldGyEK8lgEO_np78oqnfF0qN1YU3duHERyQy4uCi3fxhrl3ECY4O3UX4cCUXYgUYyymMJWeWc1dEGQnqpvJa-cqRiczQW5zr09K7ttgpEbUYoHLL1bYxrJvKSZ0lksd3Ijhad9oaU3BDmwc4t3HoPTj"
+              src="/mabkhara-incense.png"
             />
           </div>
           <div className="md:pl-16">
@@ -113,7 +112,7 @@ export default function HomePage() {
               <img
                 alt="Oud Al Hera Cherry Blossom"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVMXoLxhHOz0zO1a_fwcFG5BamEcbs_UAf5g8LQIdehnbpKmvwLVd3rKBBkwviZdpeYRAZwY4rpEI3yysPhnnkW0uBPn3vnWUaSN5hhHGjQUjFNITwBRJuQkFNrJc1eQvcYviEepRZxIBhAQwo94z0JemaNhR7Wt5_6QL5Pl_2_Ynr-LqW7LIqEKYUPhwe7MS1qh43ZmZ9Oc0ASueWM3xxXKbylHyrCVTozmsG4oV0XX8aIiRGWMX_PirZBYkuV0gKmML7PyRIg8f1"
+                src="/blossom-oud.png"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 p-12 w-full">
@@ -134,7 +133,7 @@ export default function HomePage() {
               <img
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80"
                 alt="Luxury perfume bottle with golden cap on reflective black marble surface"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ58ShXpNwMF4kgOzvyqdWN4XrqcpedcBetJltOKDY4n4jLqkdb6UIF5T-rrhRCy7WLeFAXbwL-h3OTb_2UnPgptH1YmEKolqU1CMXM4mOSZQ97c7ZCJSh1BBaRNhDgMzScznJdD7HtVCFaeLElj1_7OBkME6EYmh0YQIpHP3Ac5KvYLPu8vJgIZntTwWo9c2zeha_n99BaP1yvllEk2LkvIboiivlqBQhAsrIfD8D1E0QXVj_fDSqfyvoe70CxVRTKiGIfHKTPvre"
+                src="/crystal-flacons.png"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 p-8">
@@ -154,7 +153,7 @@ export default function HomePage() {
           <img
             alt="Discovery Set"
             className="w-full h-full object-cover opacity-30"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZrVlFLrZMaJbmibHHqeRbUt9H5XekOjZmyGd52W_cYdrq56woLvzykZXh0j1FDFFN8008oWH3eE9y7tHKrevB4XBEsX8thWqf0ayTkBrs33Q4vwNU8cMlZ3feeSzSuvfuafWL_2Be6CH-Rf0sD43jYPLV0ipLfm2c17OrlwyTCdr6f62kj-OhslmF1HYSoZl2BZjo7ZIXsdfaG_OZLA0T1vLa6qv5ytdTQTU1IknuxGBCEHCGaOE7mF6TGbF2f2EX3gZA84k5sOpi"
+            src="/attar-discovery-set.png"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent" />
         </div>
@@ -179,13 +178,13 @@ export default function HomePage() {
             <span className="material-symbols-outlined text-primary text-5xl mb-6">
               workspace_premium
             </span>
-            <h2 className="font-headline text-headline-lg mb-6">Bespoke Fragrance</h2>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
-              Collaborate with our master perfumers to create a signature scent that reflects your
-              individual journey. A truly singular luxury experience.
+            <h2 className="font-headline text-headline-md mb-4">Bespoke Fragrance Curation</h2>
+            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-8">
+              Work directly with our master distillers in Dubai and London to craft your own
+              private oud reserve.
             </p>
             <a
-              className="inline-block px-10 py-4 border border-primary/40 text-primary font-label text-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all"
+              className="inline-block px-10 py-4 border border-primary text-primary font-label text-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all"
               href="#"
             >
               Inquire for Private Consultation
@@ -199,9 +198,9 @@ export default function HomePage() {
         <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-5 gap-gutter items-center">
           <div className="lg:col-span-3">
             <img
-              className="w-full h-auto shadow-2xl rounded-sm"
+              className="w-full h-auto shadow-2xl rounded-sm max-h-[600px] object-cover"
               alt="Promise perfume bottle by Oud Al Hera with a fine mist spray"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuChjmiMDPoiod2REQHDebTtyzXcmdkzJKv_spiiR2NlVFqLCZHkkNtOtiyq7HQr3A8_XQqBmD2qU3xm3S2_D781bb9UdnQcd6wn7mhWqbSXUqVlIAlirXQfpuJrgW-JOa39lkyL80dC0uurkCG9ekgc30xmJyKCbFGaZTyjppmLzPIphSztPvUWRrwIOUGblEOLHP-DbKUbvQnem9OJrJWDOjgjDLwJlmjqrQkOURYy1cHfxT_aaSg_7vLtM_BrwLk2uVXLWS-KYzq7"
+              src="/promise-bottle.png"
             />
           </div>
           <div className="lg:col-span-2 lg:pl-12">
@@ -214,63 +213,87 @@ export default function HomePage() {
                 Sandalwood
               </span>
               <span className="px-3 py-1 border border-primary/30 text-[10px] uppercase text-primary font-label">
-                Bergamot
+                Rose Absolute
               </span>
               <span className="px-3 py-1 border border-primary/30 text-[10px] uppercase text-primary font-label">
-                Pure Oud
+                Ambergris
               </span>
             </div>
-            <p className="font-body text-body-lg text-on-surface-variant mb-10 leading-relaxed italic">
-              "Every bottle holds a memory. Promise is a tribute to the sacred oaths of the past,
-              captured in a vessel of liquid gold and deep red."
+            <p className="font-body text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+              A profound testament to the ancient art of perfumery. Promise opens with the rare warmth
+              of Mysore Sandalwood before settling into a heart of Taif Rose and deep, aged Oud.
             </p>
             <Link
               className="w-full py-5 bg-primary text-on-primary font-label text-label-sm uppercase tracking-widest transition-all hover:brightness-110 block text-center"
               to="/product/promise"
             >
-              Add to Private Collection
+              Discover Promise
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Store Locator / Boutique Finder */}
+      {/* Heritage & Values */}
       <section className="py-section-gap bg-surface-container">
+        <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter text-center">
+          <div className="p-8">
+            <span className="material-symbols-outlined text-4xl text-primary mb-6">eco</span>
+            <h3 className="font-headline text-headline-md mb-4">Ethical Harvest</h3>
+            <p className="font-body text-body-md text-on-surface-variant">
+              Every drop of Oud is sustainably sourced from private plantations in Sylhet and Trat.
+            </p>
+          </div>
+          <div className="p-8 border-y md:border-y-0 md:border-x border-outline-variant/20">
+            <span className="material-symbols-outlined text-4xl text-primary mb-6">science</span>
+            <h3 className="font-headline text-headline-md mb-4">Pure Extrait</h3>
+            <p className="font-body text-body-md text-on-surface-variant">
+              Formulated at 35% oil concentration for an enduring sillage that lasts over 24 hours.
+            </p>
+          </div>
+          <div className="p-8">
+            <span className="material-symbols-outlined text-4xl text-primary mb-6">
+              history_edu
+            </span>
+            <h3 className="font-headline text-headline-md mb-4">Royal Heritage</h3>
+            <p className="font-body text-body-md text-on-surface-variant">
+              Recipes preserved from royal archives, refined for contemporary connoisseurs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Boutique Finder Teaser */}
+      <section className="py-section-gap">
         <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
             <div>
-              <h2 className="font-headline text-headline-lg mb-6">Our Boutiques</h2>
-              <p className="font-body text-body-md text-on-surface-variant mb-8">
-                Experience the sensory world of Oud Al Hera in person at our flagship locations
-                across the globe.
+              <span className="font-label text-label-sm uppercase tracking-widest text-primary mb-4 block">
+                Sanctuaries of Scent
+              </span>
+              <h2 className="font-headline text-headline-lg mb-8">Visit Our Boutiques</h2>
+              <p className="font-body text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                Experience the Oud Al Hera collection in person. Our boutiques are designed as sensory
+                temples where our specialists guide you through an olfactive tasting.
               </p>
-              <ul className="space-y-6">
-                <li className="border-b border-outline-variant pb-4">
-                  <h4 className="font-headline text-headline-md text-primary mb-1">Dubai Mall</h4>
-                  <p className="text-label-sm text-on-surface-variant/60 uppercase">
-                    Fashion Avenue, Ground Floor
-                  </p>
+              <ul className="space-y-4 font-headline text-body-lg mb-10">
+                <li className="flex items-center gap-4">
+                  <span className="w-2 h-2 bg-primary rounded-full" /> Dubai Mall, Fashion Avenue
                 </li>
-                <li className="border-b border-outline-variant pb-4">
-                  <h4 className="font-headline text-headline-md text-primary mb-1">London</h4>
-                  <p className="text-label-sm text-on-surface-variant/60 uppercase">
-                    Mayfair, Bond Street
-                  </p>
+                <li className="flex items-center gap-4">
+                  <span className="w-2 h-2 bg-primary rounded-full" /> Harrods, London (Salon de
+                  Parfums)
                 </li>
-                <li className="border-b border-outline-variant pb-4">
-                  <h4 className="font-headline text-headline-md text-primary mb-1">Paris</h4>
-                  <p className="text-label-sm text-on-surface-variant/60 uppercase">
-                    Avenue Montaigne
-                  </p>
+                <li className="flex items-center gap-4">
+                  <span className="w-2 h-2 bg-primary rounded-full" /> Place Vendôme, Paris
                 </li>
               </ul>
             </div>
             <div className="h-[500px] bg-surface-container-high rounded-sm overflow-hidden border border-primary/10">
               <div
-                className="w-full h-full grayscale opacity-60 hover:grayscale-0 transition-all duration-700 bg-cover bg-center"
+                className="w-full h-full opacity-80 hover:opacity-100 transition-all duration-700 bg-cover bg-center"
                 style={{
                   backgroundImage:
-                    "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCw4lLKFJQK1pGgsTUbszmCbIdaznIE4lfjBRmLxZWLt-4GOCWcw1mVYgBb2FAO-42mfHx4HWJH3PqF52PeRoGvh_QJ3D8KsEM5JUeChsGs7hdFAHwDwDWlZZIRIzqpQN20huG6iS2yQb7PlQnuiv1r3_oiDCQWRv41mnPABCOltTm0FnWRY4cN6aXGkovf4o9emMhhY4x4j7SyYNL7zzL2F3-JhsKVLbMhdYuuD2p9uFI0UyKAlbcFocs9ed4n6jb-vBdvAdSAJ2hI')",
+                    "url('/crystal-flacons.png')",
                 }}
               />
             </div>

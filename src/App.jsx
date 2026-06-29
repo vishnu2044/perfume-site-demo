@@ -5,7 +5,7 @@ import CollectionsPage from './pages/CollectionsPage';
 import ProductPage from './pages/ProductPage';
 import OurStoryPage from './pages/OurStoryPage';
 import BoutiquesPage from './pages/BoutiquesPage';
-import PlaceholderPage from './pages/PlaceholderPage';
+import ArtOfOudPage from './pages/ArtOfOudPage';
 
 export default function App() {
   return (
@@ -16,7 +16,7 @@ export default function App() {
         <Route path="/product/promise" element={<ProductPage />} />
         <Route path="/our-story" element={<OurStoryPage />} />
         <Route path="/boutiques" element={<BoutiquesPage />} />
-        <Route path="/art-of-oud" element={<PlaceholderPage />} />
+        <Route path="/art-of-oud" element={<ArtOfOudPage />} />
       </Routes>
     </Layout>
   );

@@ -82,7 +82,7 @@ export default function OurStoryPage() {
             <img
               className="w-full h-full object-cover transition-transform duration-[2s] hover:scale-105"
               alt="Oud Al Hera heritage and craftsmanship"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeZSgWfLjsE3hAhniRhwZIfsxHQ5X_gKTkyvyieXDe-C9v5hvIfUl1id-RoySVUsYqEedf0Ns3ylw0bhD7i2ASNqfD24gmA_5EFr7pPudsjTcXxnyBqKoNuqQN6TfKsKDi9YWXodTwc03z1fwu0p5bygOkc9PsP2NqfrYhqJRtUUBP1xhD6c7Y_jIBnl6khGI6G26L8GHmBtE-3oErYPTUzoOaWn118gPgpeDsOoGjdC9cpgy_MA0JNglW6OXGZGrFr-TzDOtKVGn4"
+              src="/crystal-flacons.png"
             />
             <div className="absolute inset-0 ring-1 ring-inset ring-primary/20" />
           </div>
@@ -93,96 +93,69 @@ export default function OurStoryPage() {
       <section className="bg-surface-container py-section-gap">
         <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end mb-20">
-            <div className="md:col-span-8 reveal-on-scroll">
+            <div className="md:col-span-8">
               <span className="font-label text-label-sm uppercase tracking-widest text-primary mb-4 block">
-                The Soul of the Scent
+                Sustainable Mastery
               </span>
-              <h2 className="font-display text-headline-lg text-on-surface">
-                The Sacred Quest for <br />
-                Precious Agarwood
+              <h2 className="font-headline text-headline-lg text-on-surface">
+                Sourcing the Sacred Agarwood
               </h2>
-            </div>
-            <div className="md:col-span-4 reveal-on-scroll">
-              <p className="font-body text-body-md text-on-surface-variant italic border-l border-primary/30 pl-6 py-2">
-                "A single gram of pure Oud oil contains more history than a thousand years of written
-                word."
-              </p>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-            {/* Feature Card 1 */}
-            <div className="bg-surface p-10 border border-outline-variant/10 reveal-on-scroll">
-              <div className="w-12 h-12 bg-primary-container/10 flex items-center justify-center mb-8">
-                <span
-                  className="material-symbols-outlined text-primary"
-                  style={{ fontVariationSettings: "'FILL' 1" }}
-                >
-                  eco
-                </span>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="p-10 bg-surface border border-outline-variant/20 flex flex-col justify-between h-[360px]">
+              <span className="material-symbols-outlined text-primary text-4xl">eco</span>
+              <div>
+                <h3 className="font-headline text-headline-md text-on-surface mb-4">
+                  Wild Harvested
+                </h3>
+                <p className="font-body text-body-md text-on-surface-variant">
+                  We partner exclusively with multi-generational foragers in Sylhet and Trat,
+                  ensuring only naturally fallen or ethically tapped Aquilaria trees are utilized.
+                </p>
               </div>
-              <h3 className="font-headline text-headline-md mb-4 text-on-surface">Wild Sourcing</h3>
-              <p className="font-body text-body-md text-on-surface-variant">
-                We source our resins from sustainable, wild-harvested trees in Southeast Asia,
-                ensuring only the most mature agarwood reaches our distillers.
-              </p>
             </div>
-            {/* Feature Card 2 */}
-            <div
-              className="bg-surface p-10 border border-outline-variant/10 reveal-on-scroll"
-              style={{ transitionDelay: '0.1s' }}
-            >
-              <div className="w-12 h-12 bg-primary-container/10 flex items-center justify-center mb-8">
-                <span
-                  className="material-symbols-outlined text-primary"
-                  style={{ fontVariationSettings: "'FILL' 1" }}
-                >
-                  science
-                </span>
+
+            <div className="p-10 bg-surface border border-outline-variant/20 flex flex-col justify-between h-[360px]">
+              <span className="material-symbols-outlined text-primary text-4xl">science</span>
+              <div>
+                <h3 className="font-headline text-headline-md text-on-surface mb-4">
+                  Hydro-Distillation
+                </h3>
+                <p className="font-body text-body-md text-on-surface-variant">
+                  Using traditional copper stills, our oil is distilled over 30 to 60 days using pure
+                  mountain spring water to preserve its most delicate facets.
+                </p>
               </div>
-              <h3 className="font-headline text-headline-md mb-4 text-on-surface">
-                Artisanal Distillation
-              </h3>
-              <p className="font-body text-body-md text-on-surface-variant">
-                Using traditional copper stills and low-temperature techniques, we capture the
-                deepest animalic and woody nuances of the wood.
-              </p>
             </div>
-            {/* Feature Card 3 */}
-            <div
-              className="bg-surface p-10 border border-outline-variant/10 reveal-on-scroll"
-              style={{ transitionDelay: '0.2s' }}
-            >
-              <div className="w-12 h-12 bg-primary-container/10 flex items-center justify-center mb-8">
-                <span
-                  className="material-symbols-outlined text-primary"
-                  style={{ fontVariationSettings: "'FILL' 1" }}
-                >
-                  history_edu
-                </span>
+
+            <div className="p-10 bg-surface border border-outline-variant/20 flex flex-col justify-between h-[360px]">
+              <span className="material-symbols-outlined text-primary text-4xl">history_edu</span>
+              <div>
+                <h3 className="font-headline text-headline-md text-on-surface mb-4">
+                  Aging &amp; Maturation
+                </h3>
+                <p className="font-body text-body-md text-on-surface-variant">
+                  Like fine wine, our Dehn Al Oud rests in velvet-lined dark rooms for a minimum of 5
+                  to 25 years before formulation.
+                </p>
               </div>
-              <h3 className="font-headline text-headline-md mb-4 text-on-surface">
-                The Aging Process
-              </h3>
-              <p className="font-body text-body-md text-on-surface-variant">
-                Our oils are aged in dark conditions for up to 24 months, allowing the fragrance to
-                develop its signature velvet-like smoothness.
-              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Craftsmanship Visuals */}
-      <section className="py-section-gap px-margin-mobile md:px-margin-desktop overflow-hidden">
-        <div className="max-w-[1440px] mx-auto">
+      {/* Craftsmanship Section */}
+      <section className="py-section-gap overflow-hidden">
+        <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
             <div className="lg:col-span-7 relative reveal-on-scroll">
               <div className="absolute -top-20 -left-20 w-80 h-80 bg-primary/5 rounded-full blur-[100px]" />
               <img
                 className="w-full h-auto relative z-10 border border-outline-variant/10 shadow-2xl"
                 alt="Oud Al Hera bottle craftsmanship"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvrMUy4qXOr4dIZOoWclrhO_2x11l01cqmL-VeGNTGhZ7vPo7cCxKcXwQiEOoRswJii0Qnm358zu1X1yJdObRnvDKKPr-_loZ1077zEr-h83EZIOcY6oO3kL2h1htnGzPnUKJJexi6PlkWod4V7WQ3TVRdBYYWysLoEcXPp4GYJrmw3J_csUqt_zy5XHLd08GJOTmypMfvCABtHmMfHGCcrkh8u0W4DduKMxZr0jXcZ4gQvpueFoWGmuJ1-ro6GmBA5_zQQhqBis9N"
+                src="/promise-bottle.png"
               />
             </div>
             <div className="lg:col-span-4 lg:col-start-9 reveal-on-scroll">

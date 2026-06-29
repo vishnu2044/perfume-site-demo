@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
 const navLinks = [
+  { to: '/', label: 'Home' },
   { to: '/collections', label: 'Collections' },
   { to: '/our-story', label: 'Our Story' },
   { to: '/boutiques', label: 'Boutiques' },
@@ -27,8 +28,10 @@ export default function Navbar() {
   }, [location]);
 
   const isActive = (path) => {
-    if (path === '/collections' && location.pathname === '/') return true;
-    return location.pathname === path;
+    if (path === '/' && location.pathname === '/') return true;
+    if (path !== '/' && location.pathname.startsWith(path)) return true;
+    if (path === '/collections' && location.pathname.startsWith('/product/')) return true;
+    return false;
   };
 
   return (

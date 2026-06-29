@@ -34,7 +34,7 @@ export default function ProductPage() {
             <img
               className="w-full h-full object-cover object-center opacity-90 hover:scale-105 transition-transform duration-[3s]"
               alt="Promise fragrance bottle by Oud Al Hera"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZrVlFLrZMaJbmibHHqeRbUt9H5XekOjZmyGd52W_cYdrq56woLvzykZXh0j1FDFFN8008oWH3eE9y7tHKrevB4XBEsX8thWqf0ayTkBrs33Q4vwNU8cMlZ3feeSzSuvfuafWL_2Be6CH-Rf0sD43jYPLV0ipLfm2c17OrlwyTCdr6f62kj-OhslmF1HYSoZl2BZjo7ZIXsdfaG_OZLA0T1vLa6qv5ytdTQTU1IknuxGBCEHCGaOE7mF6TGbF2f2EX3gZA84k5sOpi"
+              src="/promise-bottle.png"
             />
           </div>
           {/* Interactive Tag */}
@@ -239,9 +239,9 @@ export default function ProductPage() {
         </div>
         <div className="order-1 lg:order-2 relative aspect-[4/5] overflow-hidden rounded-lg group">
           <img
-            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 scale-100 group-hover:scale-110"
+            className="w-full h-full object-cover transition-all duration-1000 scale-100 group-hover:scale-105"
             alt="Artisanal craftsmanship of Oud Al Hera bottles"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvrMUy4qXOr4dIZOoWclrhO_2x11l01cqmL-VeGNTGhZ7vPo7cCxKcXwQiEOoRswJii0Qnm358zu1X1yJdObRnvDKKPr-_loZ1077zEr-h83EZIOcY6oO3kL2h1htnGzPnUKJJexi6PlkWod4V7WQ3TVRdBYYWysLoEcXPp4GYJrmw3J_csUqt_zy5XHLd08GJOTmypMfvCABtHmMfHGCcrkh8u0W4DduKMxZr0jXcZ4gQvpueFoWGmuJ1-ro6GmBA5_zQQhqBis9N"
+            src="/crystal-flacons.png"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-40" />
         </div>
